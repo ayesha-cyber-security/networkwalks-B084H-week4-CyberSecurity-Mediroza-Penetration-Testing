@@ -92,7 +92,7 @@ Detail: I tested the login functionality to understand how the application handl
 #### Step 4 - Result - 3 Confidential Reports Retrieved
 After gaining access, I successfully retrieved 3 confidential PDF lab reports from inside the application.
 
-![Lab Reports](4-lab-reports.ong)
+![Lab Reports](4-lab-reports.png)
 
 Result: M1 Successfully Completed. All 3 files retrieved.
 
@@ -127,6 +127,41 @@ Result: Report 3 Successfully Unlocked.
 All 3 encrypted files were successfully cracked and their contents were recovered.
 
 Result: M2 Successfully Completed.
+
+### Milestone 3 - Critical Data Exposure
+
+#### Step 1 - Thorough Analysis of Everything Retrieved So Far
+I conducted a thorough analysis of all the files retrieved in M1 and M2, including the 3 decrypted lab reports.
+
+
+Detail: I re-checked all retrieved files and their contents to look for any hidden clue pointing to further exposure.
+
+#### Step 2 - Examine All File Properties Carefully
+I looked beyond the obvious content and examined all file properties carefully, including metadata, file names, and hidden paths.
+
+
+Detail: During this examination, one finding pointed to a further critical exposure on the server - an old directory.
+
+#### Step 3 - Discovered Old Directory
+During further exploration in Firefox, I discovered an old exposed directory on the server.
+
+![Old Directory](8-old.png)
+
+Detail: The directory was accessible at /old on the target application and contained a database backup file.
+
+#### Step 4 - Database Backup File Found
+On opening the /old directory, I found a database backup file. On analysing this file with AI tools, I found a critical data exposure.
+
+![Database Backup](9-info.png)
+
+Detail: The backup file contained the staff table with employee details including job titles, departments, and monthly salaries, along with shareholder details of the hospital.
+
+#### Final Result - Readable Summary of Confidential Data
+- Total employees found with salaries and departments in staff table
+- Shareholder details of the hospital found in backup file
+- Full documented evidence of the exposure saved with proof
+
+Result: M3 Successfully Completed. This was a Critical Severity Finding.
 
 
 ## 04 - Risk Rating
